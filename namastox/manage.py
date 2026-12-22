@@ -695,7 +695,7 @@ def predictLocalModels (raname, username, models, versions):
     if not succes:
         return False, results
     
-    success, ra_repo_path = getRepositoryPath (raname)
+    success, ra_repo_path = getRepositoryPath (raname, username)
     structure_sdf = os.path.join(ra_repo_path,'structure.sdf')
 
     generalInfo = ra.getGeneralInfo()
